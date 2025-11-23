@@ -1,0 +1,23 @@
+.dashboard {
+    padding: 20px;
+  }
+  
+  .dashboard h1 {
+    color: #007bff;
+  }
+  
+  .dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .dashboard-table th, .dashboard-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+  
+  .dashboard-table th {
+    background-color: #f4f4f4;
+    text-align: left;
+  }
+  
